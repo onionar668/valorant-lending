@@ -1,0 +1,327 @@
+@font-face {
+    font-family: 'Druk Wide';
+    font-style: normal;
+    font-weight: normal;
+    src: local('Druk Wide'), url('DrukWideBold.woff') format('woff');
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Druk Wide', sans-serif;
+}
+
+/*Header Section*/
+
+.header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #1F2326;
+    height: 120px;
+}
+
+.header__logo {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 50px;
+}   
+.headr__light-border{
+    position: relative;
+}
+.headr__light-border::before {
+    content: "";
+    width: 3px;
+    height: 80%;
+    position: absolute;
+    background-color: #fff;
+    border-radius: 5px;
+    top: 5px;
+    left: -30px;
+}
+
+
+.header__nav-list {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    color: #fff;
+}
+
+.header__nav-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    position: relative;
+} 
+.header__nav-item::before{
+    position: absolute;
+    content: '';
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: #fff;
+    transition: all 0.4s ease;
+}
+.header__nav-item:hover::before{
+    width: 100%;
+    transition: all 0.4s ease;
+}  
+
+.header__user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: bold;
+}
+.header__user p{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+}
+.header__user p:hover{
+    color: #FF4656;
+    transform: scale(1.1);
+    transition: all 0.4s ease;
+}
+.header__user .header__user-avatar {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+}
+
+/*Agents Section */
+
+
+.main {
+    background-image: url(/images/bg1.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 191px;
+}
+
+
+/*Agents Section*/
+
+
+.agents {
+    width: 100%;
+    justify-content: center;
+    display: flex;
+    gap: 100px;
+    margin-top: -50px;
+}
+
+.agents__titleLogo {
+    display: flex;
+    align-items: end;
+    margin-bottom: 2%;
+    gap: 20px;
+}
+
+.agents__title {
+    color: transparent;
+    -webkit-text-stroke: 1px #fff;
+    font-weight: 700;
+    font-size: 120px;
+    position: relative;
+    letter-spacing: 10px;
+    text-align: center;
+    writing-mode: tb-rl;
+    overflow: hidden;
+}
+.agents__title::before{
+    position: absolute;
+    content: '';
+    width: 1px;
+    height: 50%;
+    border-right: 15px double #ffffffa4;
+    bottom: 0px;
+    right: 0px;
+    animation: borderTitle 2s infinite linear;
+}
+
+@keyframes borderTitle {
+    0%, 20%{
+        bottom: -100%;
+    }
+    100%{
+        bottom: 100%;
+    }
+}
+
+
+.agents__list {
+    display: flex;
+    gap: 100px;
+    padding: 40px;
+    margin-top: 50px;
+}
+
+.agent-card {
+    background-color: #1F2326;
+    border-top-left-radius: 20px;
+    position: relative;
+    width: 250px;
+    cursor: pointer;
+    transition:all 0.5s ease-in-out;
+}
+.agent-card:hover{
+    background-color: #fff;
+    transform: scale(1.1);
+    transition:all 0.5s ease-in-out;
+}
+.agents__agent {
+    position: relative;
+}
+.agent-country{
+    position: absolute;
+    top: 20px;
+    left: 60px;
+    font-size: 18px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: #FF4656;
+    writing-mode: tb-rl;
+    transition: all 0.5s ease-in-out;
+}
+.agent-card:hover .agent-country{
+    left: 30px;
+    transition: all 0.5s ease-in-out;
+}
+.agent-name{
+    position: absolute;
+    top: 10px;
+    left: 0px;
+    font-size: 50px;
+    font-weight: 800;
+    color: transparent;
+    -webkit-text-stroke: 1px #fff;
+    writing-mode: tb-rl;
+    transition: all 0.5s ease-in-out;
+}
+.agent-card:hover .agent-name{
+    -webkit-text-stroke: 1px #000000;
+    left: -35px;
+    transition: all 0.5s ease-in-out;
+}
+.agent-card__img {
+    width: 250px;
+    height: 550px;
+}
+
+.agents__agent-ability {
+    position: absolute;
+    width: 250px;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 0;
+    background-color: #1F2326;
+    left: 50px;
+    bottom: -20px;
+    transition: all 0.5s ease-in-out;
+
+}
+
+.agents__agent-ability img{
+    width: 40px;
+    height: 45px;
+    margin-right: 10px;
+}
+.agent-card:hover .agents__agent-ability {
+    background-color: #FF4656;
+    transition: all 0.5s ease-in-out;
+}
+
+/*Abilities Section*/
+
+.abilities {
+    position: absolute;
+    bottom: 10px;
+    left: 40px;
+    width: 90%;
+    justify-content: center;
+    display: flex;
+    gap: 100px;
+    margin-top: 100px;
+}
+
+.ability__card {
+    background-color: #fff;
+    border: 2px solid #1F2326;
+    border-top-left-radius: 20px;
+    width: 400px;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    z-index: 2;
+}
+
+.ability__card-tile {
+    color: #C4C4C4;
+    font-weight: 900;
+    font-size: 20px;
+}
+
+.ability__card-subtitle {
+    color: #000000;
+    font-weight: 700;
+    font-size: 16px;
+    padding-top: 10px;
+}
+
+.ability__card-text {
+    color: #818181;
+    padding-top: 10px;
+    width: 230px;
+}
+
+.ability__card-img {
+    position: relative;
+}
+
+
+.ability__card-img::before {
+    position: absolute;
+    content: '';
+    width: 100px;
+    height: 100px;
+    z-index: -1;
+    bottom: -10px;
+    right: 10px;
+    background-color: #FF4656;
+}
+
+.ability__card-next {
+    background-color: #fff;
+    border: 2px solid #1F2326;
+    border-top-left-radius: 20px;
+    width: 200px;
+    height: 150px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+.ability__card-next:hover{
+    background-color: #FF4656;
+    border: 2px solid #fff;
+    transition: all 0.4s ease;
+}
